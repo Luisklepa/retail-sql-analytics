@@ -4,6 +4,8 @@
 
 A production-ready SQL analytics repository demonstrating intermediate-to-advanced PostgreSQL skills for retail business intelligence. Built on the Superstore dataset with a full ETL pipeline, star schema, KPIs, and advanced analytical queries.
 
+_Proyecto de analítica SQL en PostgreSQL orientado a **performance retail**, mostrando habilidades intermedias–avanzadas de SQL para BI: pipeline ETL completo, modelo estrella, KPIs y consultas analíticas avanzadas sobre el dataset Superstore._
+
 ---
 
 ## Quick Start
