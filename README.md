@@ -112,6 +112,24 @@ FROM monthly_revenue ORDER BY month_start;
 
 ---
 
+## Relevance for Data / BI roles
+
+This project is intended as an **SQL technical portfolio piece for Data Analyst / BI positions**, because it:
+
+- Demonstrates **intermediate–advanced SQL** in PostgreSQL (CTEs, window functions, dimensional modeling).
+- Translates **business questions** (discounts, customer concentration, loss-making products) into concrete queries.
+- Connects technical results to **business recommendations** (pricing adjustments, discount policy, focus on key customers).
+
+## Typical BI usage
+
+The queries in this repository can be used to feed:
+
+- **Profitability and discount dashboards** (Power BI, Tableau, etc.).
+- **Key customer / Pareto 80–20 views** for sales and account management teams.
+- Reusable semantic models or views in a BI tool, based on `sql/06_business_questions.sql`.
+
+---
+
 ## Business Context
 
 This project models **retail performance analytics** for a US-based superstore selling Office Supplies, Furniture, and Technology across four regions (North, East, South, West). The analyses support:
